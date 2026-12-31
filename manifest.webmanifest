@@ -1,0 +1,16 @@
+{
+  "name": "VANTHEX ESPORTS Rewards Portal",
+  "short_name": "VTX Rewards",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08090c",
+  "theme_color": "#090a0d",
+  "icons": [
+    {
+      "src": "assets/vanthex-logo.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
